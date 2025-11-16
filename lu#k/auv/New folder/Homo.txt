@@ -1,0 +1,47 @@
+/    10. A number is a homonumber if the sum
+
+
+import java.util.*;
+class Number
+{
+public static void main(String ar[])
+{
+Scanner sc= new Scanner(System.in);
+int no=sc.nextInt();
+int chk=check(no);
+if(chk==1)
+System.out.print(" the number is a Homonumber");
+else
+System.out.print(" the number is not a Homonumber");
+}
+
+
+public static int check(int no)
+{
+int s1=sumOne(no);
+int s2=sumTwo(no);
+if(s1==s2)
+return 1;
+else
+return 0;
+}
+
+public static int sumOne(int no)
+{
+while(no>99)
+no=no/10;
+int s1=n0%10;
+no=no/10;
+return (no+s1);
+}
+
+
+public static int sumTwo(no)
+{
+int s1=no%10;
+no=no/10;
+int s2=no%10;
+return (s1+s2);
+}
+
+}

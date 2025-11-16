@@ -1,0 +1,21 @@
+import java.util.*;
+import java.io.*;
+
+class lel
+{
+public static void main(String arg[])throws IOException
+{
+Scanner sc = new Scanner(System.in);
+String mai = sc.next()+".txt";
+FileWriter fw=new FileWriter(mai,true);
+BufferedWriter bw=new BufferedWriter(fw);
+PrintWriter pw = new PrintWriter(bw);
+
+pw.print("poda manda");
+
+fw.close();
+bw.close();
+pw.close();
+}
+}
+

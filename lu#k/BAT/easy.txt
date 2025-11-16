@@ -1,0 +1,8 @@
+@echo off
+:a
+cls
+echo          (1) To Open Notepad
+echo          (2) To Excute Java Program
+echo          (3) To Combile Java Program
+echo          (4) Exit
+ s=====

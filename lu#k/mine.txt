@@ -1,0 +1,8 @@
+import java.util.*;
+class mine
+{
+public static void main(String arg[])
+{
+Scanner sc=new Scanner(System.in);
+String a=sc.nextLine();
+String a1=s1;

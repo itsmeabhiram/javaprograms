@@ -1,0 +1,13 @@
+import java.util.*;
+class frick
+{
+public static void main(String ar[])
+{
+Scanner sc = new Scanner(System.in);
+String s1 = sc.nextLine();
+String s2 = "";
+StringTokenizer st = new StringTokenizer(s1);
+
+for(int i =1; i<=st.concentToken();i++)
+{
+s2 = st.
